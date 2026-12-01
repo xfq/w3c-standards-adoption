@@ -1,0 +1,46 @@
+name: Update W3C Standards Adoption Data
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC to capture fresh Chrome UseCounter & webstatus.dev data
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch latest W3C specs & adoption telemetry
+        run: npm run fetch-data
+
+      - name: Run unit tests & verify production build
+        run: |
+          npm test
+          npm run build
+
+      - name: Commit updated snapshots if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/latest.json public/data/history.json
+          if git diff --staged --quiet; then
+            echo "No data changes today."
+          else
+            git commit -m "data: refresh W3C standards adoption snapshot ($(date -u +%Y-%m-%d))"
+            git push
+          fi

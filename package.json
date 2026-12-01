@@ -1,0 +1,25 @@
+{
+  "name": "w3c-standards-adoption",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Live dashboard evaluating real-world adoption of W3C Web Platform standards via web-specs, web-features, and Chrome UseCounters.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
