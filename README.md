@@ -75,7 +75,7 @@ Then open **http://localhost:4173** in your browser.
 2. Runs `npm test` and `npm run build` to verify integrity.
 3. Commits updated snapshots if any data changed.
 
-Connect the repository to GitHub Pages (build command: `npm run build`, output directory: `dist`) to redeploy automatically whenever a new daily snapshot is committed.
+Connect the repository to Cloudflare Pages or GitHub Pages (build command: `npm run build`, output directory: `dist`) to redeploy automatically whenever a new daily snapshot is committed.
 
 ## Project Structure
 
