@@ -5,8 +5,7 @@ export function SiteHeader() {
         <div className="banner__inner l-center">
           <p>
             <span className="banner__label">Independent project</span>
-            A daily view of W3C standard adoption, joining the W3C specification
-            registry with Chrome usage telemetry.{' '}
+            A daily view of W3C standard adoption, using the W3C spec and Chrome usage telemetry data.{' '}
             <a href="#methodology">About the data</a>
           </p>
         </div>
