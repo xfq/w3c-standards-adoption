@@ -17,11 +17,11 @@ Upstream `web-specs` and `web-features` package versions are pinned in `scripts/
 ## Metrics & Classifications
 
 - **Adoption tiers** (by the **median measured feature usage** within a spec, so one widely used feature cannot make a broad draft look ubiquitous):
-  - **Ubiquitous:** `≥ 10%`
-  - **Mainstream:** `1% – 10%`
-  - **Growing:** `0.1% – 1%`
-  - **Niche:** `< 0.1%`
-  - **No telemetry:** No UseCounter published
+  - Ubiquitous: `≥ 10%`
+  - Mainstream: `1% – 10%`
+  - Growing: `0.1% – 1%`
+  - Niche: `< 0.1%`
+  - No telemetry: No UseCounter published
   - Each spec also records **peak feature usage** and **feature telemetry coverage** (`measured features / mapped features`). Specs with less than 50% coverage are marked as partial in the explorer.
 - **Supply vs. demand gap signals** (feature-level, then aggregated by majority):
   - **Under-adopted:** most measured features are Baseline Widely yet used on `< 0.5%` of Chrome page loads.
