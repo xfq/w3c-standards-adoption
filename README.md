@@ -2,6 +2,10 @@
 
 An automatically updated web dashboard that evaluates the real-world adoption of W3C standards by combining **demand-side usage telemetry** (Chrome UseCounters) with **supply-side readiness** (Baseline status, browser implementations, and Web Platform Tests).
 
+**Live:** https://xfq.github.io/w3c-standards-adoption/
+
+[![W3C Standards Adoption Observatory dashboard screenshot](docs/screenshot.png)](https://xfq.github.io/w3c-standards-adoption/)
+
 ## Data Sources
 
 The data pipeline (`scripts/fetch-data.mjs`) joins three open, authoritative upstream datasets:
