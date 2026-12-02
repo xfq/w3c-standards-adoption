@@ -81,7 +81,7 @@ export function KpiStrip({ summary, activeGap, onSelectGap }: KpiStripProps) {
               onClick={() =>
                 onSelectGap(activeGap === 'underadopted' ? 'all' : 'underadopted')
               }
-              title="Filter to specifications where most measured features are widely supported but below 0.5% daily Chrome usage"
+              title="Filter to specifications with at least 50% telemetry coverage where a majority of mapped features are Baseline Widely below 0.5% usage and no feature reaches 1%"
             >
               <strong>{summary.underadoptedCount}</strong>
               <span>Under-adopted</span>
@@ -93,7 +93,7 @@ export function KpiStrip({ summary, activeGap, onSelectGap }: KpiStripProps) {
               onClick={() =>
                 onSelectGap(activeGap === 'ahead-of-spec' ? 'all' : 'ahead-of-spec')
               }
-              title="Filter to early-draft specifications where most measured features are Baseline Limited yet used on at least 5% of page loads"
+              title="Filter to early-draft specifications with at least 50% telemetry coverage where a majority of mapped features are Baseline Limited yet used on at least 5% of page loads"
             >
               <strong>{summary.aheadOfSpecCount}</strong>
               <span>Ahead of spec</span>

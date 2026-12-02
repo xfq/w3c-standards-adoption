@@ -69,17 +69,39 @@ test('feature-level gap signals require their own Baseline and maturity evidence
   );
 });
 
-test('aggregateAdoptionGap only promotes a spec when a majority of measured features agree', () => {
+test('aggregateAdoptionGap requires coverage, a majority of all features, and respects peak usage', () => {
   assert.equal(
-    aggregateAdoptionGap(['underadopted', 'underadopted', 'aligned']),
+    aggregateAdoptionGap(['underadopted', 'underadopted', 'aligned'], { maxUsageDaily: 0.008 }),
     'underadopted'
+  );
+  // A mainstream/ubiquitous feature vetoes a spec-wide under-adopted label.
+  assert.equal(
+    aggregateAdoptionGap(['underadopted', 'underadopted', 'aligned'], { maxUsageDaily: 0.25 }),
+    'aligned'
   );
   assert.equal(
     aggregateAdoptionGap(['ahead-of-spec', 'aligned', 'aligned']),
     'aligned'
   );
   assert.equal(aggregateAdoptionGap(['underadopted', 'aligned']), 'aligned');
-  assert.equal(aggregateAdoptionGap(['ahead-of-spec', 'unmeasured']), 'ahead-of-spec');
+  // Sparse telemetry (< 50% coverage) yields partial instead of a spec-wide gap signal.
+  assert.equal(
+    aggregateAdoptionGap(['underadopted', 'unmeasured', 'unmeasured'], { maxUsageDaily: 0.003 }),
+    'partial'
+  );
+  // At 50% coverage, 1 of 2 is not a strict majority of all features in the spec.
+  assert.equal(
+    aggregateAdoptionGap(['ahead-of-spec', 'unmeasured']),
+    'partial'
+  );
+  assert.equal(
+    aggregateAdoptionGap(['underadopted', 'unmeasured'], { maxUsageDaily: 0.004 }),
+    'partial'
+  );
+  assert.equal(
+    aggregateAdoptionGap(['ahead-of-spec', 'ahead-of-spec', 'unmeasured']),
+    'ahead-of-spec'
+  );
   assert.equal(aggregateAdoptionGap(['unmeasured', 'unmeasured']), 'unmeasured');
 });
 

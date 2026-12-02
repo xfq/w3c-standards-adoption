@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { CoreBrowser, FeatureRecord, HistorySnapshot, SpecRecord } from '../types';
 import {
   BASELINE_LABELS,
+  classifyFeatureGap,
   formatPct,
   formatUsagePct,
   GAP_LABELS,
@@ -73,10 +74,14 @@ export function SpecDetailModal({
                 className={`badge badge-${spec.adoptionGap}`}
                 title={
                   spec.adoptionGap === 'ahead-of-spec'
-                    ? 'Most measured features are Baseline Limited in an early draft yet used on at least 5% of Chrome page loads'
+                    ? 'A majority of mapped features are Baseline Limited in an early draft yet used on at least 5% of Chrome page loads'
                     : spec.adoptionGap === 'underadopted'
-                      ? 'Most measured features are Baseline Widely but used on less than 0.5% of Chrome page loads'
-                      : 'Supply and measured demand are broadly consistent'
+                      ? 'A majority of mapped features are Baseline Widely but below 0.5% usage, and no feature reaches 1% of Chrome page loads'
+                      : spec.adoptionGap === 'partial'
+                        ? 'Too few features in this specification publish Chrome UseCounter telemetry to classify the whole specification; inspect individual features below'
+                        : spec.adoptionGap === 'unmeasured'
+                          ? 'No mapped features in this specification publish Chrome UseCounter telemetry'
+                          : 'Supply and measured demand are broadly consistent across mapped features'
                 }
               >
                 {GAP_LABELS[spec.adoptionGap]}
@@ -174,14 +179,28 @@ export function SpecDetailModal({
                 </p>
               ) : (
                 <div className="feature-list">
-                  {features.map((feat) => (
+                  {features.map((feat) => {
+                    const featureGap = classifyFeatureGap({
+                      baseline: feat.baseline,
+                      usageDaily: feat.usageDaily,
+                      maturity: spec.maturity,
+                    });
+                    return (
                     <article className="feature-card" key={feat.id}>
                       <div className="feature-card__head">
                         <div>
                           <h4 className="feature-card__title">{feat.name}</h4>
-                          <span className={`badge badge-${feat.baseline}`}>
-                            {BASELINE_LABELS[feat.baseline]}
-                          </span>
+                          <div className="feature-card__badges">
+                            <span className={`badge badge-${feat.baseline}`}>
+                              {BASELINE_LABELS[feat.baseline]}
+                            </span>
+                            {(featureGap === 'underadopted' ||
+                              featureGap === 'ahead-of-spec') && (
+                              <span className={`badge badge-${featureGap}`}>
+                                {GAP_LABELS[featureGap]}
+                              </span>
+                            )}
+                          </div>
                         </div>
                         <p className="feature-card__usage">
                           {formatUsagePct(feat.usageDaily)}
@@ -231,7 +250,8 @@ export function SpecDetailModal({
                         </a>
                       </div>
                     </article>
-                  ))}
+                    );
+                  })}
                 </div>
               )}
             </section>

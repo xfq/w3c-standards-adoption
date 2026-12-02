@@ -291,20 +291,49 @@ export function classifyFeatureAdoptionGap({ baseline, usageDaily, maturity }) {
   return 'aligned';
 }
 
+export const MIN_SPEC_TELEMETRY_COVERAGE = 0.5;
+export const UNDERADOPTED_PEAK_USAGE_CAP = 0.01;
+
 /**
- * Aggregate feature-level signals into a specification-level signal. A spec is
- * only under-adopted or ahead-of-spec when a majority of its measured features
- * show that signal; a single widely used feature must not define an entire spec.
+ * Aggregate feature-level signals into a specification-level signal.
+ * - Requires at least 50% feature telemetry coverage before making a spec-level
+ *   judgment; otherwise returns `partial` (or `unmeasured` when nothing is measured).
+ * - Promotes a spec to `underadopted` or `ahead-of-spec` only when a majority of
+ *   ALL mapped features agree (not just measured ones), and never marks a spec
+ *   `underadopted` when at least one feature already has mainstream usage (>= 1%).
+ * - If measured features lean toward a gap signal but unmeasured features keep
+ *   it from a majority of the whole spec, returns `partial` rather than `aligned`.
  * @param {Array<'underadopted' | 'ahead-of-spec' | 'aligned' | 'unmeasured'>} signals
- * @returns {'underadopted' | 'ahead-of-spec' | 'aligned' | 'unmeasured'}
+ * @param {{ maxUsageDaily?: number | null }} [options]
+ * @returns {'underadopted' | 'ahead-of-spec' | 'aligned' | 'partial' | 'unmeasured'}
  */
-export function aggregateAdoptionGap(signals) {
+export function aggregateAdoptionGap(signals, { maxUsageDaily = null } = {}) {
+  if (!signals.length) return 'unmeasured';
   const measured = signals.filter((signal) => signal !== 'unmeasured');
   if (measured.length === 0) return 'unmeasured';
+
+  const coverage = measured.length / signals.length;
+  if (coverage < MIN_SPEC_TELEMETRY_COVERAGE) return 'partial';
+
   const underadopted = measured.filter((signal) => signal === 'underadopted').length;
   const aheadOfSpec = measured.filter((signal) => signal === 'ahead-of-spec').length;
-  if (underadopted / measured.length > 0.5) return 'underadopted';
-  if (aheadOfSpec / measured.length > 0.5) return 'ahead-of-spec';
+  const hasMainstreamFeature =
+    typeof maxUsageDaily === 'number' &&
+    !Number.isNaN(maxUsageDaily) &&
+    maxUsageDaily >= UNDERADOPTED_PEAK_USAGE_CAP;
+
+  if (underadopted / signals.length > 0.5 && !hasMainstreamFeature) {
+    return 'underadopted';
+  }
+  if (aheadOfSpec / signals.length > 0.5) {
+    return 'ahead-of-spec';
+  }
+  if (
+    (underadopted / measured.length > 0.5 && !hasMainstreamFeature) ||
+    aheadOfSpec / measured.length > 0.5
+  ) {
+    return 'partial';
+  }
   return 'aligned';
 }
 
@@ -486,7 +515,7 @@ export function buildDataset({
         maturity,
       })
     );
-    const adoptionGap = aggregateAdoptionGap(featureGapSignals);
+    const adoptionGap = aggregateAdoptionGap(featureGapSignals, { maxUsageDaily });
     const underadoptedFeatureCount = featureGapSignals.filter(
       (signal) => signal === 'underadopted'
     ).length;
@@ -743,7 +772,7 @@ export function validateDataset(
     if (!['ubiquitous', 'mainstream', 'growing', 'niche', 'no-telemetry'].includes(spec.adoptionTier)) {
       throw new Error(`Invalid adoptionTier for spec ${spec.id}`);
     }
-    if (!['underadopted', 'ahead-of-spec', 'aligned', 'unmeasured'].includes(spec.adoptionGap)) {
+    if (!['underadopted', 'ahead-of-spec', 'aligned', 'partial', 'unmeasured'].includes(spec.adoptionGap)) {
       throw new Error(`Invalid adoptionGap for spec ${spec.id}`);
     }
     if (!Array.isArray(spec.featureIds) || spec.featureIds.length === 0) {

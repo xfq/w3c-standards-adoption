@@ -1153,6 +1153,20 @@ button.row-title:focus-visible {
   color: #303030;
 }
 
+.badge-partial {
+  background-color: #f3f5f8;
+  color: #4a5568;
+  border: 1px dashed #b8c2cc;
+}
+
+.feature-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
 .badge-cg {
   background-color: #f3e9f4;
   color: #75336c;

@@ -23,7 +23,7 @@ const TIER_ORDER: AdoptionTier[] = [
   'no-telemetry',
 ];
 
-const GAP_ORDER: AdoptionGap[] = ['aligned', 'ahead-of-spec', 'underadopted'];
+const GAP_ORDER: AdoptionGap[] = ['aligned', 'ahead-of-spec', 'underadopted', 'partial'];
 
 export function AdoptionCharts({
   summary,
@@ -68,7 +68,7 @@ export function AdoptionCharts({
       acc[spec.adoptionGap] += 1;
       return acc;
     },
-    { underadopted: 0, 'ahead-of-spec': 0, aligned: 0, unmeasured: 0 }
+    { underadopted: 0, 'ahead-of-spec': 0, aligned: 0, partial: 0, unmeasured: 0 }
   );
 
   const toX = (spec: SpecRecord) => {
@@ -194,9 +194,9 @@ export function AdoptionCharts({
             <desc id="scatter-desc">
               {measuredSpecs.length} measured specifications are plotted on a log
               scale. {gapCounts.aligned} are aligned, {gapCounts['ahead-of-spec']}{' '}
-              are ahead of their specification maturity, and{' '}
-              {gapCounts.underadopted} are under-adopted. A text version is
-              available in the explorer table below.
+              are ahead of their specification maturity, {gapCounts.underadopted}{' '}
+              are under-adopted, and {gapCounts.partial} have partial telemetry
+              coverage. A text version is available in the explorer table below.
             </desc>
 
             {yTicks.map((t) => {

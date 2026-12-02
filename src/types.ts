@@ -1,7 +1,8 @@
 export type Maturity = 'REC' | 'CR' | 'WD' | 'ED' | 'CG' | 'NOTE' | 'DISCONTINUED';
 export type BaselineStatus = 'widely' | 'newly' | 'limited';
 export type AdoptionTier = 'ubiquitous' | 'mainstream' | 'growing' | 'niche' | 'no-telemetry';
-export type AdoptionGap = 'underadopted' | 'ahead-of-spec' | 'aligned' | 'unmeasured';
+export type AdoptionGap = 'underadopted' | 'ahead-of-spec' | 'aligned' | 'partial' | 'unmeasured';
+export type FeatureAdoptionGap = 'underadopted' | 'ahead-of-spec' | 'aligned' | 'unmeasured';
 export type CoreBrowser = 'chrome' | 'edge' | 'firefox' | 'safari';
 
 export interface BrowserImpl {

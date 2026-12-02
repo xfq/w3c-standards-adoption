@@ -1,4 +1,11 @@
-import type { AdoptionGap, AdoptionTier, BaselineStatus, Maturity, SpecRecord } from '../types';
+import type {
+  AdoptionGap,
+  AdoptionTier,
+  BaselineStatus,
+  FeatureAdoptionGap,
+  Maturity,
+  SpecRecord,
+} from '../types';
 
 export function formatUsagePct(fraction: number | null | undefined): string {
   if (fraction === null || fraction === undefined || Number.isNaN(fraction)) {
@@ -83,6 +90,7 @@ export const GAP_META: Record<AdoptionGap, { label: string; color: string }> = {
   underadopted: { label: 'Under-adopted', color: '#A82615' },
   'ahead-of-spec': { label: 'Ahead of spec', color: '#C28605' },
   aligned: { label: 'Aligned', color: '#046704' },
+  partial: { label: 'Partial telemetry', color: '#6E7781' },
   unmeasured: { label: 'Unmeasured', color: '#545454' },
 };
 
@@ -96,8 +104,46 @@ export const GAP_LABELS: Record<AdoptionGap, string> = {
   underadopted: 'Under-adopted',
   'ahead-of-spec': 'Ahead of spec',
   aligned: 'Aligned',
+  partial: 'Partial telemetry',
   unmeasured: 'Unmeasured',
 };
+
+export function classifyFeatureGap({
+  baseline,
+  usageDaily,
+  maturity,
+}: {
+  baseline: BaselineStatus;
+  usageDaily: number | null;
+  maturity: Maturity;
+}): FeatureAdoptionGap {
+  if (usageDaily === null || usageDaily === undefined || Number.isNaN(usageDaily)) {
+    return 'unmeasured';
+  }
+  if (baseline === 'widely' && usageDaily < 0.005) return 'underadopted';
+  const earlySpec = maturity === 'ED' || maturity === 'WD' || maturity === 'CG';
+  if (earlySpec && baseline === 'limited' && usageDaily >= 0.05) return 'ahead-of-spec';
+  return 'aligned';
+}
+
+export function formatFeatureGapSummary(spec: SpecRecord): string | null {
+  const parts: string[] = [];
+  if (spec.underadoptedFeatureCount > 0) {
+    parts.push(
+      `${spec.underadoptedFeatureCount} under-adopted feature${
+        spec.underadoptedFeatureCount === 1 ? '' : 's'
+      }`
+    );
+  }
+  if (spec.aheadOfSpecFeatureCount > 0) {
+    parts.push(
+      `${spec.aheadOfSpecFeatureCount} ahead-of-spec feature${
+        spec.aheadOfSpecFeatureCount === 1 ? '' : 's'
+      }`
+    );
+  }
+  return parts.length ? parts.join(' · ') : null;
+}
 
 export function specsToCsv(specs: SpecRecord[]): string {
   const header = [

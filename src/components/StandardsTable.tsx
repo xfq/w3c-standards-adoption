@@ -10,6 +10,7 @@ import type {
 } from '../types';
 import {
   BASELINE_LABELS,
+  formatFeatureGapSummary,
   formatPct,
   formatUsagePct,
   GAP_LABELS,
@@ -323,6 +324,7 @@ export function StandardsTable({
                   <option value="underadopted">Under-adopted</option>
                   <option value="ahead-of-spec">Ahead of spec</option>
                   <option value="aligned">Aligned</option>
+                  <option value="partial">Partial telemetry</option>
                   <option value="unmeasured">Unmeasured</option>
                 </select>
               </div>
@@ -534,6 +536,12 @@ export function StandardsTable({
                       <span className={`badge badge-${spec.adoptionGap}`}>
                         {GAP_LABELS[spec.adoptionGap]}
                       </span>
+                      {(() => {
+                        const featureNote = formatFeatureGapSummary(spec);
+                        return featureNote ? (
+                          <span className="row-sub">{featureNote}</span>
+                        ) : null;
+                      })()}
                     </td>
                   </tr>
                 ))}
