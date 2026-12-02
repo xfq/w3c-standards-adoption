@@ -8,15 +8,16 @@ An automatically updated web dashboard that evaluates the real-world adoption of
 
 ## Data Sources
 
-The data pipeline (`scripts/fetch-data.mjs`) joins three open, authoritative upstream datasets:
+The data pipeline (`scripts/fetch-data.mjs`) joins four open upstream datasets:
 
 1. **W3C Specs** — [`w3c/browser-specs`](https://github.com/w3c/browser-specs) (`web-specs` `index.json`) for official W3C specifications, Working Groups / Community Groups, and maturity status (`REC`, `CR`, `WD`, `ED`, `CG`, `NOTE`).
 2. **Web Platform Dashboard API** — [`api.webstatus.dev/v1/features`](https://webstatus.dev/) for daily Chrome UseCounter page-load percentages (`usage.chrome.daily`), Baseline status (`widely` / `newly` / `limited`), browser implementation versions, and WPT interop scores.
 3. **Web Features Metadata** — [`web-platform-dx/web-features`](https://github.com/web-platform-dx/web-features) (`data.json`) for human-readable feature descriptions and groups.
+4. **WebDX CG Spec Mapping** — [`web-specs.json`](https://github.com/web-platform-dx/web-features-mappings/blob/main/mappings/web-specs.json) for feature-to-spec shortnames. Each refresh reads the upstream mapping and indexes feature records by W3C spec shortname for aggregation.
 
 > Specs or features without Chrome UseCounter telemetry are explicitly marked **`No telemetry`** rather than `0%`.
 
-Upstream `web-specs` and `web-features` package versions are pinned in `scripts/fetch-data.mjs` for reproducible daily builds. Bump them deliberately when adopting a newer data source version.
+Upstream `web-specs` and `web-features` package versions are pinned in `scripts/fetch-data.mjs` to control which package versions each daily build uses. Bump them deliberately when adopting a newer data source version.
 
 ## Metrics & Classifications
 

@@ -1,7 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildDataset, updateHistory, validateDataset } from './lib/pipeline.mjs';
+import { buildDataset, updateHistory, validateDataset, WEB_SPECS_MAPPING_URL } from './lib/pipeline.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -151,11 +151,12 @@ async function writeJsonAtomic(filePath, value) {
 
 async function main() {
   console.log(
-    `Fetching web-specs@${WEB_SPECS_VERSION}, web-features@${WEB_FEATURES_VERSION}, and webstatus.dev telemetry...`
+    `Fetching web-specs@${WEB_SPECS_VERSION}, web-features@${WEB_FEATURES_VERSION}, the WebDX spec mapping, and webstatus.dev telemetry...`
   );
-  const [allSpecs, webFeaturesMeta, webstatusFeatures] = await Promise.all([
+  const [allSpecs, webFeaturesMeta, webSpecsMapping, webstatusFeatures] = await Promise.all([
     fetchJson(WEB_SPECS_URL),
     fetchJson(WEB_FEATURES_URL),
+    fetchJson(WEB_SPECS_MAPPING_URL),
     fetchAllWebstatusFeatures(),
   ]);
 
@@ -171,11 +172,13 @@ async function main() {
     allSpecs,
     webstatusFeatures,
     webFeaturesMeta,
+    webSpecsMapping,
     generatedAt: new Date().toISOString(),
     sources: {
       webSpecs: WEB_SPECS_URL,
       webstatusApi: WEBSTATUS_API_BASE,
       webFeatures: WEB_FEATURES_URL,
+      webSpecsMapping: WEB_SPECS_MAPPING_URL,
     },
   });
 

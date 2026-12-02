@@ -222,7 +222,6 @@ function buildFixture({ includeBaseline = true } = {}) {
     {
       feature_id: 'early-feature',
       name: 'Early feature',
-      spec: { links: [{ link: 'https://www.w3.org/TR/early-spec/#feature' }] },
       baseline: { status: 'limited' },
       usage: { chrome: { daily: 0.06 } },
       browser_implementations: {
@@ -247,6 +246,11 @@ function buildFixture({ includeBaseline = true } = {}) {
   return {
     allSpecs,
     webstatusFeatures,
+    webSpecsMapping: {
+      'scroll-driven-animations': [{ shortname: 'scroll-animations-1' }, { shortname: 'scroll-animations-1' }],
+      'early-feature': [{ shortname: 'early-spec' }, { shortname: 'missing-spec' }],
+      a: [{ shortname: 'html' }],
+    },
     webFeaturesMeta: {
       features: {
         'scroll-driven-animations': {
@@ -304,6 +308,21 @@ test('buildDataset uses median feature usage for tiers and aggregates feature-le
     () => validateDataset(dataset, { minMappedSpecs: 10 }),
     /expected at least/
   );
+});
+
+test('buildDataset groups a feature under every W3C shortname in the WebDX mapping', () => {
+  const fixture = buildFixture();
+  fixture.webSpecsMapping['early-feature'].push({ shortname: 'scroll-animations-1' });
+  delete fixture.webSpecsMapping['scroll-driven-animations'];
+
+  const dataset = buildDataset(fixture);
+
+  assert.deepEqual(dataset.features.map((feature) => feature.id), ['early-feature']);
+  assert.deepEqual(dataset.features[0].specIds, ['early-spec', 'scroll-animations-1']);
+  assert.deepEqual(dataset.specs.map((spec) => spec.featureIds), [
+    ['early-feature'],
+    ['early-feature'],
+  ]);
 });
 
 test('buildDataset refuses to invent a Baseline status', () => {

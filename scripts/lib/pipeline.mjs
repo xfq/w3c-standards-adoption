@@ -308,27 +308,41 @@ export function aggregateAdoptionGap(signals) {
   return 'aligned';
 }
 
+export const WEB_SPECS_MAPPING_URL =
+  'https://raw.githubusercontent.com/web-platform-dx/web-features-mappings/main/mappings/web-specs.json';
+
 /**
- * Join W3C specs, webstatus.dev features, and web-features metadata into the dashboard dataset.
+ * Join W3C specs and feature data using the WebDX CG mapping.
  * @param {object} input
  * @param {Array<any>} input.allSpecs
  * @param {Array<any>} input.webstatusFeatures
+ * @param {Record<string, { shortname: string }[]>} input.webSpecsMapping
  * @param {{ features?: Record<string, any>, groups?: Record<string, any> }} input.webFeaturesMeta
  * @param {string} [input.generatedAt]
- * @param {{ webSpecs: string, webstatusApi: string, webFeatures: string }} [input.sources]
+ * @param {{ webSpecs: string, webstatusApi: string, webFeatures: string, webSpecsMapping: string }} [input.sources]
  */
 export function buildDataset({
   allSpecs,
   webstatusFeatures,
+  webSpecsMapping,
   webFeaturesMeta = {},
   generatedAt = new Date().toISOString(),
   sources = {
     webSpecs: 'https://unpkg.com/web-specs@latest/index.json',
     webstatusApi: 'https://api.webstatus.dev/v1/features',
     webFeatures: 'https://unpkg.com/web-features@latest/data.json',
+    webSpecsMapping: WEB_SPECS_MAPPING_URL,
   },
 }) {
-  const { w3cSpecs, matchUrl } = buildW3cSpecIndex(allSpecs);
+  if (!webSpecsMapping || typeof webSpecsMapping !== 'object' || Array.isArray(webSpecsMapping) ||
+      Object.values(webSpecsMapping).some((entries) =>
+        !Array.isArray(entries) || entries.some((entry) => typeof entry?.shortname !== 'string')
+      )) {
+    throw new Error('Invalid WebDX web-specs mapping.');
+  }
+
+  const w3cSpecs = allSpecs.filter((spec) => spec.organization === 'W3C');
+  const w3cSpecIds = new Set(w3cSpecs.map((spec) => spec.shortname));
   const metaFeatures = webFeaturesMeta.features || {};
   const metaGroups = webFeaturesMeta.groups || {};
 
@@ -337,15 +351,12 @@ export function buildDataset({
   const mappedFeatures = [];
 
   for (const wf of webstatusFeatures) {
-    const links = (wf.spec?.links || []).map((l) => l.link).filter(Boolean);
-    const matchedSpecs = new Map();
-    for (const link of links) {
-      const spec = matchUrl(link);
-      if (spec) {
-        matchedSpecs.set(spec.shortname, spec);
-      }
-    }
-    if (matchedSpecs.size === 0) continue;
+    const specIds = [...new Set(
+      (Object.hasOwn(webSpecsMapping, wf.feature_id) ? webSpecsMapping[wf.feature_id] : [])
+        .map(({ shortname }) => shortname)
+        .filter((shortname) => w3cSpecIds.has(shortname))
+    )];
+    if (specIds.length === 0) continue;
 
     const meta = metaFeatures[wf.feature_id] || {};
     const groupIds = Array.isArray(meta.group)
@@ -396,14 +407,13 @@ export function buildDataset({
     }
     const baseline = baselineRaw;
 
-    const specIds = [...matchedSpecs.keys()];
     const featureRecord = {
       id: wf.feature_id,
       name: wf.name || meta.name || wf.feature_id,
       description: meta.description || '',
       groups: groupNames,
       specIds,
-      specLinks: links,
+      specLinks: (wf.spec?.links || []).map((l) => l.link).filter(Boolean),
       baseline,
       baselineLowDate: wf.baseline?.low_date || null,
       baselineHighDate: wf.baseline?.high_date || null,
