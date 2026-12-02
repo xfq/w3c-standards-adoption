@@ -74,7 +74,9 @@ export function SpecDetailModal({
                 className={`badge badge-${spec.adoptionGap}`}
                 title={
                   spec.adoptionGap === 'ahead-of-spec'
-                    ? 'A majority of mapped features are Baseline Limited in an early draft yet used on at least 5% of Chrome page loads'
+                    ? spec.baselineBreakdown.limited === 0
+                      ? 'All mapped features are Baseline Newly or Widely Available while the specification is still at an early stage'
+                      : 'A majority of mapped features are Baseline Limited in an early-stage specification and used on at least 5% of Chrome page loads'
                     : spec.adoptionGap === 'underadopted'
                       ? 'A majority of mapped features are Baseline Widely but below 0.5% usage, and no feature reaches 1% of Chrome page loads'
                       : spec.adoptionGap === 'partial'

@@ -286,6 +286,26 @@ function buildFixture({ includeBaseline = true } = {}) {
   };
 }
 
+test('all mapped features reaching Baseline flags early specs independently of telemetry', () => {
+  for (const maturity of ['ED', 'WD', 'CG']) {
+    assert.equal(
+      aggregateAdoptionGap(['unmeasured', 'underadopted'], { allFeaturesBaseline: true, maturity }),
+      'ahead-of-spec'
+    );
+  }
+  for (const maturity of ['CR', 'REC']) {
+    assert.equal(
+      aggregateAdoptionGap(['aligned'], { allFeaturesBaseline: true, maturity }),
+      'aligned'
+    );
+  }
+  assert.equal(aggregateAdoptionGap(['aligned'], { maturity: 'WD' }), 'aligned');
+  assert.equal(
+    aggregateAdoptionGap([], { allFeaturesBaseline: true, maturity: 'WD' }),
+    'unmeasured'
+  );
+});
+
 test('buildDataset uses median feature usage for tiers and aggregates feature-level gaps', () => {
   const fixture = buildFixture();
   const dataset = buildDataset({
@@ -306,15 +326,15 @@ test('buildDataset uses median feature usage for tiers and aggregates feature-le
   assert.equal(scroll.medianUsageDaily, 0.0878793);
   assert.equal(scroll.featureCoverage, 1);
   assert.equal(scroll.adoptionTier, 'mainstream');
-  // A widely supported, newly Baseline feature is not "ahead of spec".
-  assert.equal(scroll.adoptionGap, 'aligned');
+  assert.equal(scroll.adoptionGap, 'ahead-of-spec');
+  assert.equal(scroll.aheadOfSpecFeatureCount, 0);
 
   const early = dataset.specs.find((spec) => spec.id === 'early-spec');
   assert.ok(early);
   assert.equal(early.adoptionGap, 'ahead-of-spec');
   assert.equal(early.aheadOfSpecFeatureCount, 1);
 
-  assert.equal(dataset.summary.aheadOfSpecCount, 1);
+  assert.equal(dataset.summary.aheadOfSpecCount, 2);
   assert.equal(dataset.summary.underadoptedCount, 0);
   assert.equal(dataset.summary.tierCounts.mainstream, 2);
   validateDataset(dataset);

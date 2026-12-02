@@ -30,7 +30,7 @@ Upstream `web-specs` and `web-features` package versions are pinned in `scripts/
   - Each spec also records **peak feature usage** and **feature telemetry coverage** (`measured features / mapped features`). Specs with less than 50% coverage are marked as partial in the explorer.
 - **Supply vs. demand gap signals** (feature-level, then aggregated conservatively):
   - **Under-adopted:** at least 50% of mapped features have telemetry, a majority of **all** mapped features are Baseline Widely yet used on `< 0.5%` of Chrome page loads, and no feature in the spec reaches `1%` daily usage.
-  - **Ahead of spec:** at least 50% of mapped features have telemetry, and a majority of **all** mapped features belong to an early draft (`ED`, `WD`, or `CG`), are Baseline Limited, and are used on `≥ 5%` of Chrome page loads.
+  - **Ahead of spec:** an early-stage specification (`ED`, `WD`, or `CG`) whose mapped features are all Baseline Newly or Widely Available, even without usage telemetry. Early-stage specifications also qualify when at least 50% of mapped features have telemetry and a majority of **all** mapped features are Baseline Limited and used on `≥ 5%` of Chrome page loads.
   - **Partial telemetry:** some features have telemetry, but coverage is below 50% or unmeasured features prevent a majority of all mapped features from agreeing; individual feature signals are surfaced in the explorer and detail modal instead of extrapolating to the entire spec.
   - **Aligned:** measured supply and demand are broadly consistent across the spec.
 

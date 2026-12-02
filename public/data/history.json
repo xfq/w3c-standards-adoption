@@ -372,7 +372,7 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T03:50:14.206Z",
+      "generatedAt": "2026-12-02T04:08:21.954Z",
       "summary": {
         "mappedSpecs": 317,
         "specsWithTelemetry": 188,
@@ -382,8 +382,8 @@
         "measuredFeatureCoverage": 0.4502,
         "lowCoverageSpecCount": 58,
         "widelyBaselineFeaturesPct": 0.4707,
-        "underadoptedCount": 2,
-        "aheadOfSpecCount": 9
+        "underadoptedCount": 0,
+        "aheadOfSpecCount": 68
       },
       "specUsage": {
         "css-borders-4": 0.779211,

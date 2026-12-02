@@ -273,6 +273,10 @@ export function buildW3cSpecIndex(allSpecs) {
   return { w3cSpecs, byShortname, matchUrl };
 }
 
+function isEarlySpec(maturity) {
+  return maturity === 'ED' || maturity === 'WD' || maturity === 'CG';
+}
+
 /**
  * Classify an individual feature's supply/demand signal.
  * @param {object} params
@@ -286,8 +290,7 @@ export function classifyFeatureAdoptionGap({ baseline, usageDaily, maturity }) {
     return 'unmeasured';
   }
   if (baseline === 'widely' && usageDaily < 0.005) return 'underadopted';
-  const earlySpec = maturity === 'ED' || maturity === 'WD' || maturity === 'CG';
-  if (earlySpec && baseline === 'limited' && usageDaily >= 0.05) return 'ahead-of-spec';
+  if (isEarlySpec(maturity) && baseline === 'limited' && usageDaily >= 0.05) return 'ahead-of-spec';
   return 'aligned';
 }
 
@@ -296,19 +299,25 @@ export const UNDERADOPTED_PEAK_USAGE_CAP = 0.01;
 
 /**
  * Aggregate feature-level signals into a specification-level signal.
- * - Requires at least 50% feature telemetry coverage before making a spec-level
+ * - Flags early specifications whose mapped features have all reached Baseline,
+ *   regardless of Chrome usage coverage.
+ * - For usage-based signals, requires at least 50% feature telemetry coverage before making a spec-level
  *   judgment; otherwise returns `partial` (or `unmeasured` when nothing is measured).
- * - Promotes a spec to `underadopted` or `ahead-of-spec` only when a majority of
+ * - For usage-based signals, promotes a spec to `underadopted` or `ahead-of-spec` only when a majority of
  *   ALL mapped features agree (not just measured ones), and never marks a spec
  *   `underadopted` when at least one feature already has mainstream usage (>= 1%).
  * - If measured features lean toward a gap signal but unmeasured features keep
  *   it from a majority of the whole spec, returns `partial` rather than `aligned`.
  * @param {Array<'underadopted' | 'ahead-of-spec' | 'aligned' | 'unmeasured'>} signals
- * @param {{ maxUsageDaily?: number | null }} [options]
+ * @param {{ maxUsageDaily?: number | null, allFeaturesBaseline?: boolean, maturity?: Parameters<typeof classifyFeatureAdoptionGap>[0]["maturity"] }} [options]
  * @returns {'underadopted' | 'ahead-of-spec' | 'aligned' | 'partial' | 'unmeasured'}
  */
-export function aggregateAdoptionGap(signals, { maxUsageDaily = null } = {}) {
+export function aggregateAdoptionGap(
+  signals,
+  { maxUsageDaily = null, allFeaturesBaseline = false, maturity } = {}
+) {
   if (!signals.length) return 'unmeasured';
+  if (allFeaturesBaseline && isEarlySpec(maturity)) return 'ahead-of-spec';
   const measured = signals.filter((signal) => signal !== 'unmeasured');
   if (measured.length === 0) return 'unmeasured';
 
@@ -515,7 +524,11 @@ export function buildDataset({
         maturity,
       })
     );
-    const adoptionGap = aggregateAdoptionGap(featureGapSignals, { maxUsageDaily });
+    const adoptionGap = aggregateAdoptionGap(featureGapSignals, {
+      maxUsageDaily,
+      allFeaturesBaseline: baselineBreakdown.limited === 0,
+      maturity,
+    });
     const underadoptedFeatureCount = featureGapSignals.filter(
       (signal) => signal === 'underadopted'
     ).length;
