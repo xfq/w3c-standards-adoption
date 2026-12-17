@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:58:07.675Z",
+  "generatedAt": "2026-12-17T12:45:01.542Z",
   "sources": {
     "webSpecs": "https://unpkg.com/web-specs@4.23.0/index.json",
     "webstatusApi": "https://api.webstatus.dev/v1/features",
@@ -101,7 +101,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.4,
-      "avgWptScore": 0.7347,
+      "avgWptScore": 0.7998,
       "avgBrowserSupport": 2.4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -177,7 +177,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6,
-      "avgWptScore": 0.918,
+      "avgWptScore": 0.9187,
       "avgBrowserSupport": 3.8,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -214,7 +214,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9536,
+      "avgWptScore": 0.954,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -258,7 +258,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7778,
-      "avgWptScore": 0.8313,
+      "avgWptScore": 0.8318,
       "avgBrowserSupport": 3.44,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -294,7 +294,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8908,
+      "avgWptScore": 0.891,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -373,7 +373,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.8539,
+      "avgWptScore": 0.8543,
       "avgBrowserSupport": 3.63,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -418,7 +418,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.9,
-      "avgWptScore": 0.8339,
+      "avgWptScore": 0.8419,
       "avgBrowserSupport": 3.6,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 1,
@@ -460,7 +460,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7143,
-      "avgWptScore": 0.8438,
+      "avgWptScore": 0.8658,
       "avgBrowserSupport": 3.43,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -499,7 +499,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.8096,
+      "avgWptScore": 0.8102,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -538,7 +538,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9414,
+      "avgWptScore": 0.9435,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -617,7 +617,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9597,
+      "avgWptScore": 0.9604,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -670,7 +670,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.9444,
-      "avgWptScore": 0.9176,
+      "avgWptScore": 0.9222,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -715,7 +715,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6,
-      "avgWptScore": 0.8639,
+      "avgWptScore": 0.8653,
       "avgBrowserSupport": 3.3,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -751,7 +751,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.9333,
+      "avgWptScore": 0.93,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -861,7 +861,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8925,
+      "avgWptScore": 0.8943,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -897,7 +897,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.8995,
+      "avgWptScore": 0.9019,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1008,7 +1008,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.966,
+      "avgWptScore": 0.9658,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1051,7 +1051,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.625,
-      "avgWptScore": 0.8778,
+      "avgWptScore": 0.8814,
       "avgBrowserSupport": 3.75,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1166,7 +1166,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.5557,
+      "avgWptScore": 0.5569,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -1209,7 +1209,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.8912,
+      "avgWptScore": 0.8956,
       "avgBrowserSupport": 3.63,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1253,7 +1253,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.8641,
+      "avgWptScore": 0.8696,
       "avgBrowserSupport": 3.67,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1289,7 +1289,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.7371,
+      "avgWptScore": 0.7414,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1396,7 +1396,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8333,
-      "avgWptScore": 0.8509,
+      "avgWptScore": 0.8579,
       "avgBrowserSupport": 3.81,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1440,7 +1440,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5556,
-      "avgWptScore": 0.8915,
+      "avgWptScore": 0.9087,
       "avgBrowserSupport": 3.44,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1477,7 +1477,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8237,
+      "avgWptScore": 0.8378,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -1515,7 +1515,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9213,
+      "avgWptScore": 0.9226,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1552,7 +1552,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8468,
+      "avgWptScore": 0.8507,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -1588,7 +1588,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8468,
+      "avgWptScore": 0.8507,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1628,7 +1628,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8875,
+      "avgWptScore": 0.8889,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1665,7 +1665,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8353,
+      "avgWptScore": 0.9325,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1716,7 +1716,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.5368,
+      "avgWptScore": 0.5488,
       "avgBrowserSupport": 2.75,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -1768,7 +1768,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7059,
-      "avgWptScore": 0.857,
+      "avgWptScore": 0.8584,
       "avgBrowserSupport": 3.76,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1846,7 +1846,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.6053,
+      "avgWptScore": 0.6059,
       "avgBrowserSupport": 2.33,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -1921,7 +1921,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.9512,
+      "avgWptScore": 0.9535,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -1960,7 +1960,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.9177,
+      "avgWptScore": 0.9191,
       "avgBrowserSupport": 3,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -1998,7 +1998,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.3771,
+      "avgWptScore": 0.3792,
       "avgBrowserSupport": 2.67,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2071,7 +2071,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.4561,
+      "avgWptScore": 0.4907,
       "avgBrowserSupport": 2,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2118,7 +2118,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.9167,
-      "avgWptScore": 0.9392,
+      "avgWptScore": 0.9414,
       "avgBrowserSupport": 3.75,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2192,7 +2192,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.92,
+      "avgWptScore": 0.9219,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2343,7 +2343,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.2,
-      "avgWptScore": 0.7247,
+      "avgWptScore": 0.726,
       "avgBrowserSupport": 2.8,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2380,7 +2380,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8967,
+      "avgWptScore": 0.91,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2419,7 +2419,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.9751,
+      "avgWptScore": 0.9777,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2456,7 +2456,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.4642,
+      "avgWptScore": 0.4815,
       "avgBrowserSupport": 1,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2567,7 +2567,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8954,
+      "avgWptScore": 0.8981,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2605,7 +2605,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.7783,
+      "avgWptScore": 0.777,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -2644,7 +2644,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8723,
+      "avgWptScore": 0.8758,
       "avgBrowserSupport": 3.75,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -2685,7 +2685,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.777,
+      "avgWptScore": 0.7864,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 1,
@@ -2726,7 +2726,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.777,
+      "avgWptScore": 0.7864,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 1,
@@ -2780,7 +2780,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6316,
-      "avgWptScore": 0.7885,
+      "avgWptScore": 0.7901,
       "avgBrowserSupport": 3.47,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2912,7 +2912,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.7298,
+      "avgWptScore": 0.7376,
       "avgBrowserSupport": 3.13,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -2987,7 +2987,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.5577,
+      "avgWptScore": 0.5595,
       "avgBrowserSupport": 3,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -3063,7 +3063,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.9311,
+      "avgWptScore": 0.94,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -3099,7 +3099,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9479,
+      "avgWptScore": 0.9375,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -3169,7 +3169,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8,
-      "avgWptScore": 0.9243,
+      "avgWptScore": 0.9314,
       "avgBrowserSupport": 3.91,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 1,
@@ -3208,7 +3208,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.644,
+      "avgWptScore": 0.6521,
       "avgBrowserSupport": 3,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -3251,7 +3251,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.9425,
+      "avgWptScore": 0.9419,
       "avgBrowserSupport": 3.88,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -3314,7 +3314,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8571,
-      "avgWptScore": 0.8737,
+      "avgWptScore": 0.8843,
       "avgBrowserSupport": 3.96,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 1,
@@ -3360,7 +3360,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7273,
-      "avgWptScore": 0.7447,
+      "avgWptScore": 0.7649,
       "avgBrowserSupport": 3.64,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -3400,7 +3400,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.3624,
+      "avgWptScore": 0.3602,
       "avgBrowserSupport": 2,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3439,7 +3439,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.6835,
+      "avgWptScore": 0.6832,
       "avgBrowserSupport": 2.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3591,7 +3591,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.8644,
+      "avgWptScore": 0.8648,
       "avgBrowserSupport": 3.22,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -3628,7 +3628,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.6843,
+      "avgWptScore": 0.6989,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3701,7 +3701,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.9583,
+      "avgWptScore": 0.9667,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3775,7 +3775,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.7607,
+      "avgWptScore": 0.7655,
       "avgBrowserSupport": 2.67,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3861,7 +3861,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.4,
-      "avgWptScore": 0.6451,
+      "avgWptScore": 0.6999,
       "avgBrowserSupport": 2.67,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -3941,7 +3941,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6412,
+      "avgWptScore": 0.6491,
       "avgBrowserSupport": 3.33,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4014,7 +4014,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7105,
-      "avgWptScore": 0.8536,
+      "avgWptScore": 0.8596,
       "avgBrowserSupport": 3.53,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4053,7 +4053,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.7589,
+      "avgWptScore": 0.7521,
       "avgBrowserSupport": 3.25,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4139,7 +4139,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8431,
-      "avgWptScore": 0.8891,
+      "avgWptScore": 0.8965,
       "avgBrowserSupport": 3.9,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 4,
@@ -4176,7 +4176,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8964,
+      "avgWptScore": 0.898,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4212,7 +4212,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.9322,
+      "avgWptScore": 0.937,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4252,7 +4252,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.8763,
+      "avgWptScore": 0.8766,
       "avgBrowserSupport": 3.6,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4295,7 +4295,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.7714,
+      "avgWptScore": 0.8188,
       "avgBrowserSupport": 3.13,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4334,7 +4334,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.6385,
+      "avgWptScore": 0.637,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4370,7 +4370,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.8104,
+      "avgWptScore": 0.8158,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -4483,7 +4483,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8333,
-      "avgWptScore": 0.7944,
+      "avgWptScore": 0.8066,
       "avgBrowserSupport": 4,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4527,7 +4527,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.4444,
-      "avgWptScore": 0.7307,
+      "avgWptScore": 0.7313,
       "avgBrowserSupport": 3.56,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4565,7 +4565,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.8106,
+      "avgWptScore": 0.8085,
       "avgBrowserSupport": 3.33,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -4637,7 +4637,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.5116,
+      "avgWptScore": 0.6628,
       "avgBrowserSupport": 2,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4760,7 +4760,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5714,
-      "avgWptScore": 0.8944,
+      "avgWptScore": 0.9377,
       "avgBrowserSupport": 3.86,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 1,
@@ -4836,7 +4836,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8872,
+      "avgWptScore": 0.8878,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -4873,7 +4873,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8541,
+      "avgWptScore": 0.8553,
       "avgBrowserSupport": 2,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -4922,7 +4922,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3571,
-      "avgWptScore": 0.8141,
+      "avgWptScore": 0.8391,
       "avgBrowserSupport": 3.43,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5031,7 +5031,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.9265,
+      "avgWptScore": 0.9559,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -5107,7 +5107,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.8,
-      "avgWptScore": 0.8107,
+      "avgWptScore": 0.8143,
       "avgBrowserSupport": 3.8,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 1,
@@ -5144,7 +5144,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.7161,
+      "avgWptScore": 0.7214,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5257,7 +5257,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.5582,
+      "avgWptScore": 0.5597,
       "avgBrowserSupport": 2,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -5293,7 +5293,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6613,
+      "avgWptScore": 0.6627,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5329,7 +5329,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6613,
+      "avgWptScore": 0.6627,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5509,7 +5509,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.3125,
+      "avgWptScore": 0.3281,
       "avgBrowserSupport": 2,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5618,7 +5618,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.8098,
+      "avgWptScore": 0.9765,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -5846,7 +5846,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.8988,
+      "avgWptScore": 0.8907,
       "avgBrowserSupport": 3.75,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 1,
@@ -5893,7 +5893,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.1667,
-      "avgWptScore": 0.6392,
+      "avgWptScore": 0.702,
       "avgBrowserSupport": 2.67,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -6078,7 +6078,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.9057,
+      "avgWptScore": 0.907,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -6189,7 +6189,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.6781,
+      "avgWptScore": 0.7516,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6372,7 +6372,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.3214,
+      "avgWptScore": 0.3125,
       "avgBrowserSupport": 2,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6414,7 +6414,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.1429,
-      "avgWptScore": 0.8218,
+      "avgWptScore": 0.8264,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6486,7 +6486,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6618,
+      "avgWptScore": 0.8382,
       "avgBrowserSupport": 4,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6522,7 +6522,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0,
-      "avgWptScore": 0.8068,
+      "avgWptScore": 0.8466,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -6631,7 +6631,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.5932,
+      "avgWptScore": 0.5831,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6778,7 +6778,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.1924,
+      "avgWptScore": 0.2772,
       "avgBrowserSupport": 1,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6850,7 +6850,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6442,
+      "avgWptScore": 0.875,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -6999,7 +6999,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.7561,
+      "avgWptScore": 1,
       "avgBrowserSupport": 3,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -7145,7 +7145,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.698,
+      "avgWptScore": 0.6997,
       "avgBrowserSupport": 2.67,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -7473,7 +7473,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6,
-      "avgWptScore": 0.7256,
+      "avgWptScore": 0.728,
       "avgBrowserSupport": 3.8,
       "adoptionGap": "partial",
       "underadoptedFeatureCount": 0,
@@ -7617,7 +7617,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.4428,
+      "avgWptScore": 0.4452,
       "avgBrowserSupport": 0,
       "adoptionGap": "aligned",
       "underadoptedFeatureCount": 0,
@@ -7696,7 +7696,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.75,
-      "avgWptScore": 0.9236,
+      "avgWptScore": 0.9291,
       "avgBrowserSupport": 3.75,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7738,7 +7738,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.7143,
-      "avgWptScore": 0.8847,
+      "avgWptScore": 0.8868,
       "avgBrowserSupport": 3.57,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7780,7 +7780,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8079,
+      "avgWptScore": 0.8237,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -7821,7 +7821,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.7613,
+      "avgWptScore": 0.761,
       "avgBrowserSupport": 3.67,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7862,7 +7862,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.7613,
+      "avgWptScore": 0.761,
       "avgBrowserSupport": 3.67,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7902,7 +7902,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6,
-      "avgWptScore": 0.7914,
+      "avgWptScore": 0.7969,
       "avgBrowserSupport": 2.8,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7941,7 +7941,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9155,
+      "avgWptScore": 0.9175,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -7980,7 +7980,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.7733,
+      "avgWptScore": 0.7771,
       "avgBrowserSupport": 3.25,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8019,7 +8019,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0.25,
-      "avgWptScore": 0.6897,
+      "avgWptScore": 0.69,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8171,7 +8171,7 @@
       },
       "baselineDominant": "newly",
       "widelyRatio": 0.3333,
-      "avgWptScore": 0.8713,
+      "avgWptScore": 0.8724,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -8247,7 +8247,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8958,
+      "avgWptScore": 0.8981,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -8323,7 +8323,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.6667,
-      "avgWptScore": 0.9086,
+      "avgWptScore": 0.9125,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8361,7 +8361,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.679,
+      "avgWptScore": 0.6807,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8398,7 +8398,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8629,
+      "avgWptScore": 0.8687,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -8435,7 +8435,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.7596,
+      "avgWptScore": 0.7647,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8620,7 +8620,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.5178,
+      "avgWptScore": 0.5419,
       "avgBrowserSupport": 2,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8657,7 +8657,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.6822,
+      "avgWptScore": 0.6816,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8731,7 +8731,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8101,
+      "avgWptScore": 0.9111,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8768,7 +8768,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9057,
+      "avgWptScore": 0.907,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -8805,7 +8805,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.6515,
+      "avgWptScore": 0.6537,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8843,7 +8843,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8841,
+      "avgWptScore": 0.8867,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -8880,7 +8880,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8716,
+      "avgWptScore": 0.8782,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8917,7 +8917,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.8672,
+      "avgWptScore": 0.9965,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -8991,7 +8991,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 0.5,
-      "avgWptScore": 0.7,
+      "avgWptScore": 0.825,
       "avgBrowserSupport": 3.5,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -9176,7 +9176,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6027,
+      "avgWptScore": 0.6498,
       "avgBrowserSupport": 2,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10401,7 +10401,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8302,
+      "avgWptScore": 0.832,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -10509,7 +10509,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9528,
+      "avgWptScore": 0.9606,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10545,7 +10545,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.242,
+      "avgWptScore": 0.2434,
       "avgBrowserSupport": 1,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10653,7 +10653,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.7708,
+      "avgWptScore": 0.75,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10761,7 +10761,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9037,
+      "avgWptScore": 0.9106,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -10797,7 +10797,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9484,
+      "avgWptScore": 0.9563,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10905,7 +10905,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.6676,
+      "avgWptScore": 0.6706,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -10977,7 +10977,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.5,
+      "avgWptScore": 0.6429,
       "avgBrowserSupport": 2,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -11049,7 +11049,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.896,
+      "avgWptScore": 0.8978,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -11409,7 +11409,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.896,
+      "avgWptScore": 0.8978,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -11661,7 +11661,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.8238,
+      "avgWptScore": 0.8289,
       "avgBrowserSupport": 4,
       "adoptionGap": "ahead-of-spec",
       "underadoptedFeatureCount": 0,
@@ -11769,7 +11769,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.699,
+      "avgWptScore": 0.7015,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -11805,7 +11805,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.896,
+      "avgWptScore": 0.8978,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -11985,7 +11985,7 @@
       },
       "baselineDominant": "limited",
       "widelyRatio": 0,
-      "avgWptScore": 0.5804,
+      "avgWptScore": 0.5798,
       "avgBrowserSupport": 3,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -12057,7 +12057,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.7596,
+      "avgWptScore": 0.7647,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -12237,7 +12237,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9036,
+      "avgWptScore": 0.912,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -12273,7 +12273,7 @@
       },
       "baselineDominant": "widely",
       "widelyRatio": 1,
-      "avgWptScore": 0.9036,
+      "avgWptScore": 0.912,
       "avgBrowserSupport": 4,
       "adoptionGap": "unmeasured",
       "underadoptedFeatureCount": 0,
@@ -12376,12 +12376,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9445,
+      "wptScore": 0.9454,
       "wptByBrowser": {
         "chrome": 0.9875,
         "edge": 0.9875,
         "firefox": 0.9187,
-        "safari": 0.8844
+        "safari": 0.8879
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -12538,12 +12538,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.8362,
+      "wptScore": 0.8276,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.6552,
-        "safari": 0.6897
+        "safari": 0.6552
       },
       "developerUpvotes": 14,
       "vendorPositions": []
@@ -12642,12 +12642,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9556,
+      "wptScore": 0.95,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.9556,
-        "safari": 0.8667
+        "safari": 0.8444
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -12693,12 +12693,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9382,
+      "wptScore": 0.9435,
       "wptByBrowser": {
         "chrome": 0.9462,
         "edge": 0.9462,
         "firefox": 0.9892,
-        "safari": 0.871
+        "safari": 0.8925
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -12748,10 +12748,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8908,
+      "wptScore": 0.891,
       "wptByBrowser": {
         "chrome": 0.916,
-        "edge": 0.8992,
+        "edge": 0.9,
         "firefox": 0.8487,
         "safari": 0.8992
       },
@@ -12953,12 +12953,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8537,
+      "wptScore": 0.8629,
       "wptByBrowser": {
         "chrome": 0.914,
         "edge": 0.914,
         "firefox": 0.8065,
-        "safari": 0.7802
+        "safari": 0.8172
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -13231,12 +13231,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9333,
+      "wptScore": 0.93,
       "wptByBrowser": {
         "chrome": 0.9333,
         "edge": 0.9333,
         "firefox": 0.9333,
-        "safari": 0.9333
+        "safari": 0.92
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -13504,12 +13504,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.2609,
+      "wptScore": 0.2645,
       "wptByBrowser": {
         "chrome": 0.3043,
         "edge": 0.2754,
         "firefox": 0.2319,
-        "safari": 0.2319
+        "safari": 0.2464
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -13616,12 +13616,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9278,
+      "wptScore": 0.9282,
       "wptByBrowser": {
         "chrome": 0.9398,
-        "edge": 0.9398,
+        "edge": 0.9391,
         "firefox": 0.9283,
-        "safari": 0.9033
+        "safari": 0.9053
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -13668,12 +13668,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8768,
+      "wptScore": 0.9022,
       "wptByBrowser": {
         "chrome": 0.9275,
         "edge": 0.9275,
         "firefox": 0.913,
-        "safari": 0.7391
+        "safari": 0.8406
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -13719,12 +13719,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9668,
+      "wptScore": 0.9695,
       "wptByBrowser": {
         "chrome": 0.9857,
         "edge": 0.9857,
         "firefox": 0.9606,
-        "safari": 0.9355
+        "safari": 0.9462
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -13821,12 +13821,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8995,
+      "wptScore": 0.9019,
       "wptByBrowser": {
         "chrome": 0.9439,
         "edge": 0.9439,
         "firefox": 0.8598,
-        "safari": 0.8505
+        "safari": 0.8598
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -13933,12 +13933,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9343,
+      "wptScore": 0.9391,
       "wptByBrowser": {
         "chrome": 0.9744,
         "edge": 0.9744,
         "firefox": 0.891,
-        "safari": 0.8974
+        "safari": 0.9167
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -14465,12 +14465,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8904,
+      "wptScore": 0.8986,
       "wptByBrowser": {
         "chrome": 0.973,
         "edge": 0.9189,
         "firefox": 0.8919,
-        "safari": 0.7778
+        "safari": 0.8108
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -14520,12 +14520,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7371,
+      "wptScore": 0.7414,
       "wptByBrowser": {
         "chrome": 0.6293,
         "edge": 0.6293,
         "firefox": 0.8276,
-        "safari": 0.8621
+        "safari": 0.8793
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -14670,12 +14670,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9868,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.9474
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -14833,12 +14833,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8237,
+      "wptScore": 0.8378,
       "wptByBrowser": {
         "chrome": 0.9043,
         "edge": 0.8723,
         "firefox": 0.8245,
-        "safari": 0.6935
+        "safari": 0.75
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -14999,12 +14999,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8468,
+      "wptScore": 0.8507,
       "wptByBrowser": {
         "chrome": 0.8358,
         "edge": 0.8408,
         "firefox": 0.8458,
-        "safari": 0.865
+        "safari": 0.8806
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -15264,12 +15264,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.8133,
+      "wptScore": 0.9051,
       "wptByBrowser": {
         "chrome": 0.962,
         "edge": 0.9494,
         "firefox": 0.8608,
-        "safari": 0.481
+        "safari": 0.8481
       },
       "developerUpvotes": 28,
       "vendorPositions": []
@@ -15367,12 +15367,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.8125,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.25
+        "safari": 1
       },
       "developerUpvotes": 5,
       "vendorPositions": []
@@ -15647,12 +15647,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.914,
+      "wptScore": 0.9125,
       "wptByBrowser": {
         "chrome": 0.9179,
-        "edge": 0.9393,
+        "edge": 0.9362,
         "firefox": 0.9071,
-        "safari": 0.8917
+        "safari": 0.8889
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -15765,12 +15765,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9665,
+      "wptScore": 0.9632,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.9706,
-        "safari": 0.8955
+        "safari": 0.8824
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -15931,12 +15931,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9177,
+      "wptScore": 0.9191,
       "wptByBrowser": {
         "chrome": 0.9628,
         "edge": 0.9628,
         "firefox": 0.8253,
-        "safari": 0.9199
+        "safari": 0.9255
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -16194,12 +16194,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.4561,
+      "wptScore": 0.4907,
       "wptByBrowser": {
         "chrome": 0.7516,
-        "edge": 0.9379,
+        "edge": 0.9401,
         "firefox": 0,
-        "safari": 0.1349
+        "safari": 0.2712
       },
       "developerUpvotes": 36,
       "vendorPositions": [
@@ -16518,12 +16518,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.7262,
+      "wptScore": 0.7321,
       "wptByBrowser": {
         "chrome": 0.9762,
         "edge": 0.9762,
         "firefox": 0.7381,
-        "safari": 0.2143
+        "safari": 0.2381
       },
       "developerUpvotes": 13,
       "vendorPositions": []
@@ -16731,12 +16731,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6146,
+      "wptScore": 0.737,
       "wptByBrowser": {
         "chrome": 0.5417,
-        "edge": 0.5417,
+        "edge": 0.6563,
         "firefox": 0.9167,
-        "safari": 0.4583
+        "safari": 0.8333
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -16784,12 +16784,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8763,
+      "wptScore": 0.9029,
       "wptByBrowser": {
         "chrome": 0.8804,
-        "edge": 0.8804,
+        "edge": 0.8852,
         "firefox": 0.933,
-        "safari": 0.8116
+        "safari": 0.913
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -16904,12 +16904,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9722,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.8889
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -16961,12 +16961,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8407,
+      "wptScore": 0.837,
       "wptByBrowser": {
         "chrome": 0.8913,
         "edge": 0.8913,
         "firefox": 0.8913,
-        "safari": 0.6889
+        "safari": 0.6739
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -17167,12 +17167,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8506,
+      "wptScore": 0.8667,
       "wptByBrowser": {
-        "chrome": 0.9258,
-        "edge": 0.9258,
-        "firefox": 0.707,
-        "safari": 0.8438
+        "chrome": 0.9294,
+        "edge": 0.9294,
+        "firefox": 0.7098,
+        "safari": 0.898
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -17425,12 +17425,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.675,
+      "wptScore": 0.6625,
       "wptByBrowser": {
         "chrome": 0.85,
         "edge": 0.85,
         "firefox": 0.5,
-        "safari": 0.5
+        "safari": 0.45
       },
       "developerUpvotes": 32,
       "vendorPositions": [
@@ -17530,10 +17530,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.4828,
+      "wptScore": 0.4741,
       "wptByBrowser": {
         "chrome": 0.931,
-        "edge": 0.931,
+        "edge": 0.8966,
         "firefox": 0.069,
         "safari": 0
       },
@@ -17579,12 +17579,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.5934,
+      "wptScore": 0.6006,
       "wptByBrowser": {
         "chrome": 0.6437,
-        "edge": 0.6437,
+        "edge": 0.6379,
         "firefox": 0.5517,
-        "safari": 0.5345
+        "safari": 0.569
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -17690,10 +17690,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9479,
+      "wptScore": 0.9375,
       "wptByBrowser": {
         "chrome": 0.9583,
-        "edge": 0.9583,
+        "edge": 0.9167,
         "firefox": 0.9583,
         "safari": 0.9167
       },
@@ -17747,12 +17747,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8609,
+      "wptScore": 0.8804,
       "wptByBrowser": {
         "chrome": 0.9652,
         "edge": 0.9652,
         "firefox": 0.8783,
-        "safari": 0.6348
+        "safari": 0.713
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -17805,12 +17805,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9583,
+      "wptScore": 0.9667,
       "wptByBrowser": {
         "chrome": 0.9,
         "edge": 0.9667,
         "firefox": 1,
-        "safari": 0.9667
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -18898,12 +18898,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9688,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.875
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -19161,12 +19161,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8685,
+      "wptScore": 0.8977,
       "wptByBrowser": {
         "chrome": 0.974,
         "edge": 0.9675,
         "firefox": 0.7468,
-        "safari": 0.7857
+        "safari": 0.9026
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -20077,10 +20077,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6667,
+      "wptScore": 0.5833,
       "wptByBrowser": {
         "chrome": 0.6667,
-        "edge": 0.6667,
+        "edge": 0.3333,
         "firefox": 0.6667,
         "safari": 0.6667
       },
@@ -20131,12 +20131,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9177,
+      "wptScore": 0.9209,
       "wptByBrowser": {
         "chrome": 0.943,
         "edge": 0.943,
         "firefox": 0.9494,
-        "safari": 0.8354
+        "safari": 0.8481
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -20194,12 +20194,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9322,
+      "wptScore": 0.937,
       "wptByBrowser": {
         "chrome": 0.9671,
         "edge": 0.9479,
         "firefox": 0.9123,
-        "safari": 0.9014
+        "safari": 0.9205
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -20369,12 +20369,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7879,
+      "wptScore": 0.8561,
       "wptByBrowser": {
         "chrome": 0.8485,
         "edge": 0.8485,
         "firefox": 0.9394,
-        "safari": 0.5152
+        "safari": 0.7879
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -20542,12 +20542,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8104,
+      "wptScore": 0.8158,
       "wptByBrowser": {
         "chrome": 0.8475,
-        "edge": 0.8475,
+        "edge": 0.85,
         "firefox": 0.7966,
-        "safari": 0.75
+        "safari": 0.7692
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -20990,12 +20990,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8594,
+      "wptScore": 0.8605,
       "wptByBrowser": {
         "chrome": 0.9302,
         "edge": 0.8837,
         "firefox": 0.814,
-        "safari": 0.8095
+        "safari": 0.814
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -21041,12 +21041,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.5,
+      "wptScore": 0.75,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 0,
         "firefox": 1,
-        "safari": 0
+        "safari": 1
       },
       "developerUpvotes": 4,
       "vendorPositions": []
@@ -21092,12 +21092,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9958,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.9831
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -21463,14 +21463,14 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.5803,
+      "wptScore": 0.5864,
       "wptByBrowser": {
         "chrome": 0.8909,
         "edge": 0.897,
         "firefox": 0.2727,
-        "safari": 0.2606
+        "safari": 0.2848
       },
-      "developerUpvotes": 44,
+      "developerUpvotes": 45,
       "vendorPositions": []
     },
     {
@@ -21722,12 +21722,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.5116,
+      "wptScore": 0.6628,
       "wptByBrowser": {
         "chrome": 0.8837,
         "edge": 0.8837,
         "firefox": 0.1395,
-        "safari": 0.1395
+        "safari": 0.7442
       },
       "developerUpvotes": 14,
       "vendorPositions": []
@@ -22051,12 +22051,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9313,
+      "wptScore": 0.9366,
       "wptByBrowser": {
         "chrome": 0.9648,
         "edge": 0.9718,
         "firefox": 0.8521,
-        "safari": 0.9366
+        "safari": 0.9577
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -22265,12 +22265,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8541,
+      "wptScore": 0.8553,
       "wptByBrowser": {
         "chrome": 0.9085,
-        "edge": 0.9069,
+        "edge": 0.9054,
         "firefox": 0.7965,
-        "safari": 0.8044
+        "safari": 0.8107
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -22316,12 +22316,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7685,
+      "wptScore": 0.7778,
       "wptByBrowser": {
         "chrome": 0.9259,
         "edge": 0.9259,
         "firefox": 0.7037,
-        "safari": 0.5185
+        "safari": 0.5556
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -22630,7 +22630,7 @@
         "firefox": 0,
         "safari": 0
       },
-      "developerUpvotes": 109,
+      "developerUpvotes": 110,
       "vendorPositions": []
     },
     {
@@ -22675,12 +22675,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9265,
+      "wptScore": 0.9559,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.7059
+        "safari": 0.8235
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -22891,10 +22891,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6613,
+      "wptScore": 0.6627,
       "wptByBrowser": {
         "chrome": 0.8267,
-        "edge": 0.8213,
+        "edge": 0.8267,
         "firefox": 0.6453,
         "safari": 0.352
       },
@@ -23385,10 +23385,10 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.3125,
+      "wptScore": 0.3281,
       "wptByBrowser": {
         "chrome": 0.6875,
-        "edge": 0.5625,
+        "edge": 0.625,
         "firefox": 0,
         "safari": 0
       },
@@ -23604,12 +23604,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8696,
+      "wptScore": 0.953,
       "wptByBrowser": {
         "chrome": 0.9783,
-        "edge": 0.9783,
+        "edge": 0.9643,
         "firefox": 0.9203,
-        "safari": 0.6014
+        "safari": 0.9493
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -23666,12 +23666,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.5,
+      "wptScore": 0.6389,
       "wptByBrowser": {
         "chrome": 0.8889,
         "edge": 0.8889,
         "firefox": 0.1111,
-        "safari": 0.1111
+        "safari": 0.6667
       },
       "developerUpvotes": 122,
       "vendorPositions": [
@@ -23778,12 +23778,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9107,
+      "wptScore": 0.9137,
       "wptByBrowser": {
         "chrome": 0.9405,
         "edge": 0.9405,
         "firefox": 0.9167,
-        "safari": 0.8452
+        "safari": 0.8571
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -23831,12 +23831,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8214,
+      "wptScore": 0.8333,
       "wptByBrowser": {
         "chrome": 0.9048,
         "edge": 0.9048,
         "firefox": 0.7143,
-        "safari": 0.7619
+        "safari": 0.8095
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -24185,12 +24185,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.75,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0
+        "safari": 1
       },
       "developerUpvotes": 3,
       "vendorPositions": [
@@ -24507,14 +24507,14 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.4041,
+      "wptScore": 0.4033,
       "wptByBrowser": {
         "chrome": 0.691,
         "edge": 0.691,
         "firefox": 0.1248,
-        "safari": 0.1096
+        "safari": 0.1065
       },
-      "developerUpvotes": 92,
+      "developerUpvotes": 93,
       "vendorPositions": [
         {
           "vendor": "mozilla",
@@ -24942,12 +24942,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7895,
+      "wptScore": 0.8684,
       "wptByBrowser": {
         "chrome": 0.9474,
         "edge": 1,
         "firefox": 0.6842,
-        "safari": 0.5263
+        "safari": 0.8421
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -24995,12 +24995,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.5421,
+      "wptScore": 0.5519,
       "wptByBrowser": {
         "chrome": 0.7989,
-        "edge": 0.7717,
+        "edge": 0.7676,
         "firefox": 0.2663,
-        "safari": 0.3315
+        "safari": 0.375
       },
       "developerUpvotes": 274,
       "vendorPositions": [
@@ -25101,12 +25101,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6781,
+      "wptScore": 0.7516,
       "wptByBrowser": {
         "chrome": 0.7843,
         "edge": 0.7843,
         "firefox": 0.7582,
-        "safari": 0.3856
+        "safari": 0.6797
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -25362,10 +25362,10 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.3214,
+      "wptScore": 0.3125,
       "wptByBrowser": {
         "chrome": 0.6429,
-        "edge": 0.6429,
+        "edge": 0.6071,
         "firefox": 0,
         "safari": 0
       },
@@ -25781,7 +25781,7 @@
         "firefox": 0.1667,
         "safari": 0.1905
       },
-      "developerUpvotes": 34,
+      "developerUpvotes": 35,
       "vendorPositions": []
     },
     {
@@ -25876,12 +25876,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6618,
+      "wptScore": 0.8382,
       "wptByBrowser": {
         "chrome": 0.8824,
         "edge": 0.8824,
         "firefox": 0.8824,
-        "safari": 0
+        "safari": 0.7059
       },
       "developerUpvotes": 9,
       "vendorPositions": [
@@ -25990,12 +25990,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8068,
+      "wptScore": 0.8466,
       "wptByBrowser": {
         "chrome": 0.9091,
-        "edge": 0.9091,
+        "edge": 0.9318,
         "firefox": 0.8636,
-        "safari": 0.5455
+        "safari": 0.6818
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -26210,10 +26210,10 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.6,
+      "wptScore": 0.575,
       "wptByBrowser": {
         "chrome": 0.7,
-        "edge": 0.7,
+        "edge": 0.6,
         "firefox": 0.6,
         "safari": 0.4
       },
@@ -26422,12 +26422,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.6739,
+      "wptScore": 0.6957,
       "wptByBrowser": {
         "chrome": 0.913,
         "edge": 0.913,
         "firefox": 0.3478,
-        "safari": 0.5217
+        "safari": 0.6087
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -26741,12 +26741,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.3393,
+      "wptScore": 0.5089,
       "wptByBrowser": {
         "chrome": 0.6786,
         "edge": 0.6786,
         "firefox": 0,
-        "safari": 0
+        "safari": 0.6786
       },
       "developerUpvotes": 127,
       "vendorPositions": [
@@ -26848,12 +26848,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.6442,
+      "wptScore": 0.875,
       "wptByBrowser": {
         "chrome": 0.8462,
         "edge": 0.8462,
         "firefox": 0.8846,
-        "safari": 0
+        "safari": 0.9231
       },
       "developerUpvotes": 10,
       "vendorPositions": []
@@ -27111,12 +27111,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.7561,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.0244
+        "safari": 1
       },
       "developerUpvotes": 1,
       "vendorPositions": []
@@ -28260,12 +28260,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.45,
+      "wptScore": 0.5,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 0.8,
         "firefox": 0,
-        "safari": 0
+        "safari": 0.2
       },
       "developerUpvotes": 2,
       "vendorPositions": []
@@ -28309,10 +28309,10 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.4428,
+      "wptScore": 0.4452,
       "wptByBrowser": {
         "chrome": 0.8864,
-        "edge": 0.8816,
+        "edge": 0.8912,
         "firefox": 0.0016,
         "safari": 0.0016
       },
@@ -28536,12 +28536,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.881,
+      "wptScore": 0.8929,
       "wptByBrowser": {
         "chrome": 0.9048,
         "edge": 0.9048,
         "firefox": 1,
-        "safari": 0.7143
+        "safari": 0.7619
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -28593,12 +28593,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8708,
+      "wptScore": 0.8671,
       "wptByBrowser": {
         "chrome": 0.9009,
         "edge": 0.9009,
         "firefox": 0.8559,
-        "safari": 0.8257
+        "safari": 0.8108
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -29138,12 +29138,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9124,
+      "wptScore": 0.9128,
       "wptByBrowser": {
         "chrome": 0.8971,
-        "edge": 0.893,
+        "edge": 0.8939,
         "firefox": 0.9918,
-        "safari": 0.8678
+        "safari": 0.8683
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -29454,12 +29454,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.5902,
+      "wptScore": 0.614,
       "wptByBrowser": {
         "chrome": 0.9091,
         "edge": 0.8586,
         "firefox": 0.2121,
-        "safari": 0.381
+        "safari": 0.4762
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -30122,12 +30122,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9013,
+      "wptScore": 0.9079,
       "wptByBrowser": {
         "chrome": 0.8947,
         "edge": 0.8947,
         "firefox": 0.8947,
-        "safari": 0.9211
+        "safari": 0.9474
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -30426,10 +30426,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.994,
+      "wptScore": 0.9911,
       "wptByBrowser": {
         "chrome": 1,
-        "edge": 1,
+        "edge": 0.9881,
         "firefox": 1,
         "safari": 0.9762
       },
@@ -30676,12 +30676,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9697,
+      "wptScore": 0.9684,
       "wptByBrowser": {
         "chrome": 0.9757,
         "edge": 0.9806,
         "firefox": 0.966,
-        "safari": 0.9563
+        "safari": 0.9515
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -30779,12 +30779,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8648,
+      "wptScore": 0.8811,
       "wptByBrowser": {
         "chrome": 0.918,
-        "edge": 0.918,
+        "edge": 0.9344,
         "firefox": 0.8361,
-        "safari": 0.7869
+        "safari": 0.8361
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -30882,12 +30882,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9844,
+      "wptScore": 0.993,
       "wptByBrowser": {
         "chrome": 0.9951,
         "edge": 0.9951,
         "firefox": 0.989,
-        "safari": 0.9584
+        "safari": 0.9927
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -31189,10 +31189,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7542,
+      "wptScore": 0.7585,
       "wptByBrowser": {
         "chrome": 0.8983,
-        "edge": 0.9153,
+        "edge": 0.9322,
         "firefox": 0.661,
         "safari": 0.5424
       },
@@ -31543,12 +31543,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.95,
+      "wptScore": 0.9571,
       "wptByBrowser": {
         "chrome": 0.9429,
         "edge": 0.9429,
         "firefox": 0.9429,
-        "safari": 0.9714
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -31593,12 +31593,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7951,
+      "wptScore": 0.7939,
       "wptByBrowser": {
         "chrome": 0.8829,
         "edge": 0.8829,
         "firefox": 0.7512,
-        "safari": 0.6634
+        "safari": 0.6585
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32003,12 +32003,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8721,
+      "wptScore": 0.8747,
       "wptByBrowser": {
         "chrome": 0.8646,
         "edge": 0.8646,
         "firefox": 0.8854,
-        "safari": 0.8737
+        "safari": 0.8842
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32105,12 +32105,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.75,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32610,12 +32610,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9194,
+      "wptScore": 0.9274,
       "wptByBrowser": {
         "chrome": 0.9355,
         "edge": 0.9677,
         "firefox": 0.9032,
-        "safari": 0.871
+        "safari": 0.9032
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32761,12 +32761,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.903,
+      "wptScore": 0.9073,
       "wptByBrowser": {
         "chrome": 0.9397,
         "edge": 0.9397,
         "firefox": 0.8879,
-        "safari": 0.8448
+        "safari": 0.8621
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32812,12 +32812,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.88,
+      "wptScore": 0.91,
       "wptByBrowser": {
         "chrome": 0.92,
         "edge": 0.92,
         "firefox": 0.88,
-        "safari": 0.8
+        "safari": 0.92
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -32963,12 +32963,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8581,
+      "wptScore": 0.8649,
       "wptByBrowser": {
         "chrome": 0.9459,
         "edge": 0.9459,
         "firefox": 0.8919,
-        "safari": 0.6486
+        "safari": 0.6757
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -33376,12 +33376,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8333,
+      "wptScore": 0.7917,
       "wptByBrowser": {
         "chrome": 0.6667,
         "edge": 0.6667,
         "firefox": 1,
-        "safari": 1
+        "safari": 0.8333
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -34362,12 +34362,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9063,
+      "wptScore": 0.9141,
       "wptByBrowser": {
         "chrome": 0.9063,
         "edge": 0.9063,
         "firefox": 0.9063,
-        "safari": 0.9063
+        "safari": 0.9375
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -34416,12 +34416,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9348,
+      "wptScore": 0.9485,
       "wptByBrowser": {
         "chrome": 0.9835,
         "edge": 0.9615,
         "firefox": 0.9148,
-        "safari": 0.8791
+        "safari": 0.9341
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -34521,12 +34521,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.902,
+      "wptScore": 0.9085,
       "wptByBrowser": {
         "chrome": 0.9412,
         "edge": 0.9379,
         "firefox": 0.9477,
-        "safari": 0.781
+        "safari": 0.8072
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -34595,12 +34595,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8238,
+      "wptScore": 0.8289,
       "wptByBrowser": {
         "chrome": 0.8591,
         "edge": 0.8523,
         "firefox": 0.8792,
-        "safari": 0.7047
+        "safari": 0.7248
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -34692,12 +34692,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7596,
+      "wptScore": 0.7647,
       "wptByBrowser": {
         "chrome": 0.7154,
-        "edge": 0.7154,
+        "edge": 0.7165,
         "firefox": 0.8885,
-        "safari": 0.7192
+        "safari": 0.7385
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35299,12 +35299,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7859,
+      "wptScore": 0.7952,
       "wptByBrowser": {
         "chrome": 0.8196,
-        "edge": 0.8165,
+        "edge": 0.814,
         "firefox": 0.7492,
-        "safari": 0.7584
+        "safari": 0.7982
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35396,12 +35396,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.699,
+      "wptScore": 0.7015,
       "wptByBrowser": {
         "chrome": 0.7959,
-        "edge": 0.7908,
+        "edge": 0.7959,
         "firefox": 0.5102,
-        "safari": 0.699
+        "safari": 0.7041
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35496,12 +35496,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7944,
+      "wptScore": 0.8004,
       "wptByBrowser": {
         "chrome": 0.9535,
         "edge": 0.9302,
         "firefox": 0.6512,
-        "safari": 0.6429
+        "safari": 0.6667
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -35553,12 +35553,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7654,
+      "wptScore": 0.7762,
       "wptByBrowser": {
         "chrome": 0.8025,
-        "edge": 0.7963,
+        "edge": 0.8025,
         "firefox": 0.7037,
-        "safari": 0.7593
+        "safari": 0.7963
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35653,12 +35653,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.782,
+      "wptScore": 0.7801,
       "wptByBrowser": {
         "chrome": 0.9323,
         "edge": 0.9323,
         "firefox": 0.7368,
-        "safari": 0.5263
+        "safari": 0.5188
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -35818,12 +35818,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9484,
+      "wptScore": 0.9563,
       "wptByBrowser": {
         "chrome": 0.9524,
         "edge": 0.9484,
         "firefox": 0.9484,
-        "safari": 0.9444
+        "safari": 0.9762
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35870,12 +35870,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.825,
+      "wptScore": 0.8536,
       "wptByBrowser": {
         "chrome": 0.8143,
         "edge": 0.8143,
         "firefox": 0.8143,
-        "safari": 0.8571
+        "safari": 0.9714
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -35973,12 +35973,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9513,
+      "wptScore": 0.9587,
       "wptByBrowser": {
         "chrome": 0.9644,
-        "edge": 0.9653,
+        "edge": 0.962,
         "firefox": 0.9754,
-        "safari": 0.9
+        "safari": 0.9331
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36082,12 +36082,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.896,
+      "wptScore": 0.8993,
       "wptByBrowser": {
         "chrome": 0.9867,
         "edge": 0.9867,
         "firefox": 0.8982,
-        "safari": 0.7124
+        "safari": 0.7257
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36135,12 +36135,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9057,
+      "wptScore": 0.907,
       "wptByBrowser": {
         "chrome": 0.9433,
         "edge": 0.9433,
         "firefox": 0.8969,
-        "safari": 0.8394
+        "safari": 0.8446
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36240,12 +36240,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9036,
+      "wptScore": 0.912,
       "wptByBrowser": {
         "chrome": 0.9063,
         "edge": 0.9375,
         "firefox": 0.9375,
-        "safari": 0.8333
+        "safari": 0.8667
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36291,12 +36291,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9146,
+      "wptScore": 0.9187,
       "wptByBrowser": {
         "chrome": 0.935,
         "edge": 0.9512,
         "firefox": 0.9512,
-        "safari": 0.8211
+        "safari": 0.8374
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36343,12 +36343,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8302,
+      "wptScore": 0.832,
       "wptByBrowser": {
         "chrome": 0.8776,
         "edge": 0.8766,
         "firefox": 0.8027,
-        "safari": 0.7637
+        "safari": 0.7711
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -36564,12 +36564,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.917,
+      "wptScore": 0.9171,
       "wptByBrowser": {
         "chrome": 0.927,
         "edge": 0.9382,
         "firefox": 0.8764,
-        "safari": 0.9266
+        "safari": 0.927
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36671,12 +36671,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9528,
+      "wptScore": 0.9606,
       "wptByBrowser": {
         "chrome": 0.9606,
         "edge": 0.9606,
         "firefox": 0.9449,
-        "safari": 0.9449
+        "safari": 0.9764
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36725,12 +36725,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9861,
+      "wptScore": 0.9868,
       "wptByBrowser": {
         "chrome": 0.9955,
-        "edge": 0.997,
+        "edge": 0.9955,
         "firefox": 0.9835,
-        "safari": 0.9684
+        "safari": 0.9729
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36781,12 +36781,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9037,
+      "wptScore": 0.9106,
       "wptByBrowser": {
         "chrome": 0.9266,
         "edge": 0.9358,
         "firefox": 0.8716,
-        "safari": 0.8807
+        "safari": 0.9083
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36832,12 +36832,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8539,
+      "wptScore": 0.8604,
       "wptByBrowser": {
         "chrome": 0.8831,
         "edge": 0.8571,
         "firefox": 0.8571,
-        "safari": 0.8182
+        "safari": 0.8442
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -36888,12 +36888,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.896,
+      "wptScore": 0.8978,
       "wptByBrowser": {
         "chrome": 0.9343,
         "edge": 0.9343,
         "firefox": 0.854,
-        "safari": 0.8613
+        "safari": 0.8686
       },
       "developerUpvotes": null,
       "vendorPositions": [
@@ -36946,12 +36946,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8949,
+      "wptScore": 0.9006,
       "wptByBrowser": {
         "chrome": 0.9773,
         "edge": 0.9773,
         "firefox": 0.8977,
-        "safari": 0.7273
+        "safari": 0.75
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37098,12 +37098,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9333,
+      "wptScore": 0.95,
       "wptByBrowser": {
         "chrome": 0.9667,
         "edge": 0.9667,
         "firefox": 0.9667,
-        "safari": 0.8333
+        "safari": 0.9
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37255,12 +37255,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9647,
+      "wptScore": 0.9676,
       "wptByBrowser": {
         "chrome": 0.9647,
         "edge": 0.9647,
         "firefox": 0.9882,
-        "safari": 0.9412
+        "safari": 0.9529
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37306,12 +37306,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9167,
+      "wptScore": 0.9208,
       "wptByBrowser": {
         "chrome": 0.9667,
         "edge": 0.9667,
         "firefox": 0.9,
-        "safari": 0.8333
+        "safari": 0.85
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37460,12 +37460,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7996,
+      "wptScore": 0.8249,
       "wptByBrowser": {
         "chrome": 0.6704,
         "edge": 0.6742,
         "firefox": 0.97,
-        "safari": 0.8839
+        "safari": 0.985
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37664,12 +37664,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8333,
+      "wptScore": 0.8458,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.7167,
-        "safari": 0.6167
+        "safari": 0.6667
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -37767,10 +37767,10 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.96,
+      "wptScore": 0.9567,
       "wptByBrowser": {
         "chrome": 0.9867,
-        "edge": 0.9867,
+        "edge": 0.9733,
         "firefox": 0.9333,
         "safari": 0.9333
       },
@@ -38234,12 +38234,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8969,
+      "wptScore": 0.8956,
       "wptByBrowser": {
         "chrome": 0.9223,
         "edge": 0.9223,
         "firefox": 0.9191,
-        "safari": 0.8237
+        "safari": 0.8185
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -38341,12 +38341,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.5864,
+      "wptScore": 0.5911,
       "wptByBrowser": {
         "chrome": 0.8972,
         "edge": 0.8972,
         "firefox": 0.2804,
-        "safari": 0.271
+        "safari": 0.2897
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -38749,12 +38749,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8462,
+      "wptScore": 0.9038,
       "wptByBrowser": {
         "chrome": 0.9231,
         "edge": 0.9231,
         "firefox": 1,
-        "safari": 0.5385
+        "safari": 0.7692
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -39222,12 +39222,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.869,
+      "wptScore": 0.881,
       "wptByBrowser": {
         "chrome": 0.9048,
         "edge": 0.9048,
         "firefox": 0.8095,
-        "safari": 0.8571
+        "safari": 0.9048
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -39326,12 +39326,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8797,
+      "wptScore": 0.8835,
       "wptByBrowser": {
         "chrome": 0.9104,
         "edge": 0.8955,
         "firefox": 0.9403,
-        "safari": 0.7727
+        "safari": 0.7879
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -39682,12 +39682,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7521,
+      "wptScore": 0.7542,
       "wptByBrowser": {
         "chrome": 0.7479,
         "edge": 0.7563,
         "firefox": 0.7647,
-        "safari": 0.7395
+        "safari": 0.7479
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -39786,12 +39786,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9565,
+      "wptScore": 0.9293,
       "wptByBrowser": {
         "chrome": 0.9783,
         "edge": 0.9783,
         "firefox": 0.9891,
-        "safari": 0.8804
+        "safari": 0.7717
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -40813,12 +40813,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9465,
+      "wptScore": 0.9473,
       "wptByBrowser": {
         "chrome": 0.9799,
         "edge": 0.9799,
         "firefox": 0.9498,
-        "safari": 0.8763
+        "safari": 0.8796
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -40864,12 +40864,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9682,
+      "wptScore": 0.9663,
       "wptByBrowser": {
         "chrome": 0.9663,
         "edge": 0.9663,
         "firefox": 0.9738,
-        "safari": 0.9663
+        "safari": 0.9588
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41174,12 +41174,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8333,
+      "wptScore": 0.8889,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.7778,
-        "safari": 0.5556
+        "safari": 0.7778
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41226,12 +41226,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7939,
+      "wptScore": 0.7973,
       "wptByBrowser": {
         "chrome": 0.7432,
         "edge": 0.7432,
         "firefox": 0.8919,
-        "safari": 0.7973
+        "safari": 0.8108
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41282,12 +41282,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8216,
+      "wptScore": 0.8656,
       "wptByBrowser": {
         "chrome": 0.8945,
         "edge": 0.8995,
         "firefox": 0.8241,
-        "safari": 0.6683
+        "safari": 0.8442
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41335,12 +41335,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.755,
+      "wptScore": 0.7995,
       "wptByBrowser": {
         "chrome": 0.8416,
         "edge": 0.8614,
         "firefox": 0.8218,
-        "safari": 0.495
+        "safari": 0.6733
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41387,12 +41387,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8256,
+      "wptScore": 0.8372,
       "wptByBrowser": {
         "chrome": 0.9302,
         "edge": 0.9535,
         "firefox": 0.814,
-        "safari": 0.6047
+        "safari": 0.6512
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41595,12 +41595,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7611,
+      "wptScore": 0.7667,
       "wptByBrowser": {
         "chrome": 0.9556,
         "edge": 0.9556,
         "firefox": 0.5778,
-        "safari": 0.5556
+        "safari": 0.5778
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41647,12 +41647,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.9286,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0.7143
+        "safari": 1
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41700,12 +41700,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8655,
+      "wptScore": 0.866,
       "wptByBrowser": {
         "chrome": 0.8817,
-        "edge": 0.9313,
+        "edge": 0.9295,
         "firefox": 0.7672,
-        "safari": 0.8817
+        "safari": 0.8855
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -41802,12 +41802,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.8139,
+      "wptScore": 0.8194,
       "wptByBrowser": {
         "chrome": 0.7667,
         "edge": 0.8889,
         "firefox": 0.7778,
-        "safari": 0.8222
+        "safari": 0.8444
       },
       "developerUpvotes": null,
       "vendorPositions": []
@@ -42252,12 +42252,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.6202,
+      "wptScore": 0.8221,
       "wptByBrowser": {
         "chrome": 0.75,
         "edge": 0.75,
         "firefox": 0.8846,
-        "safari": 0.0962
+        "safari": 0.9038
       },
       "developerUpvotes": 134,
       "vendorPositions": [
@@ -43198,12 +43198,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.6822,
+      "wptScore": 0.6816,
       "wptByBrowser": {
         "chrome": 0.9661,
-        "edge": 0.9661,
+        "edge": 0.9596,
         "firefox": 0.4102,
-        "safari": 0.3863
+        "safari": 0.3907
       },
       "developerUpvotes": 7,
       "vendorPositions": []
@@ -43539,12 +43539,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.4669,
+      "wptScore": 0.6336,
       "wptByBrowser": {
         "chrome": 0.8284,
         "edge": 0.8431,
         "firefox": 0.1029,
-        "safari": 0.0931
+        "safari": 0.7598
       },
       "developerUpvotes": 159,
       "vendorPositions": [
@@ -44106,12 +44106,12 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.908,
+      "wptScore": 0.9111,
       "wptByBrowser": {
         "chrome": 0.9333,
         "edge": 0.9333,
         "firefox": 0.8778,
-        "safari": 0.8876
+        "safari": 0.9
       },
       "developerUpvotes": 16,
       "vendorPositions": [
@@ -44455,12 +44455,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.6676,
+      "wptScore": 0.6706,
       "wptByBrowser": {
         "chrome": 0.7412,
         "edge": 0.7412,
         "firefox": 0.8,
-        "safari": 0.3882
+        "safari": 0.4
       },
       "developerUpvotes": 3,
       "vendorPositions": []
@@ -44552,12 +44552,12 @@
         }
       },
       "browserSupportCount": 1,
-      "wptScore": 0.25,
+      "wptScore": 0.2679,
       "wptByBrowser": {
         "chrome": 0.1429,
         "edge": 0.1429,
         "firefox": 0.1429,
-        "safari": 0.5714
+        "safari": 0.6429
       },
       "developerUpvotes": 46,
       "vendorPositions": []
@@ -44657,7 +44657,7 @@
       "browserSupportCount": 2,
       "wptScore": null,
       "wptByBrowser": {},
-      "developerUpvotes": 68,
+      "developerUpvotes": 69,
       "vendorPositions": []
     },
     {
@@ -44943,12 +44943,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7532,
+      "wptScore": 0.7468,
       "wptByBrowser": {
         "chrome": 0.8354,
         "edge": 0.8481,
         "firefox": 0.8228,
-        "safari": 0.5063
+        "safari": 0.481
       },
       "developerUpvotes": 17,
       "vendorPositions": []
@@ -45180,12 +45180,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.75,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0
+        "safari": 1
       },
       "developerUpvotes": 8,
       "vendorPositions": [
@@ -45335,12 +45335,12 @@
         }
       },
       "browserSupportCount": 2,
-      "wptScore": 0.5,
+      "wptScore": 0.6429,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 0,
         "firefox": 1,
-        "safari": 0
+        "safari": 0.5714
       },
       "developerUpvotes": 7,
       "vendorPositions": []
@@ -45386,12 +45386,12 @@
         }
       },
       "browserSupportCount": 1,
-      "wptScore": 0.242,
+      "wptScore": 0.2434,
       "wptByBrowser": {
         "chrome": 0.1433,
-        "edge": 0.1422,
+        "edge": 0.1401,
         "firefox": 0.128,
-        "safari": 0.5544
+        "safari": 0.5624
       },
       "developerUpvotes": 138,
       "vendorPositions": []
@@ -45594,12 +45594,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.75,
+      "wptScore": 1,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 1,
-        "safari": 0
+        "safari": 1
       },
       "developerUpvotes": 8,
       "vendorPositions": []
@@ -45849,12 +45849,12 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.1667,
+      "wptScore": 0.375,
       "wptByBrowser": {
         "chrome": 0.1667,
         "edge": 0.1667,
         "firefox": 0.1667,
-        "safari": 0.1667
+        "safari": 1
       },
       "developerUpvotes": 0,
       "vendorPositions": []
@@ -46257,12 +46257,12 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.2805,
+      "wptScore": 0.2844,
       "wptByBrowser": {
         "chrome": 0.2935,
         "edge": 0.2935,
         "firefox": 0.2909,
-        "safari": 0.2442
+        "safari": 0.2597
       },
       "developerUpvotes": 64,
       "vendorPositions": []
@@ -46403,7 +46403,7 @@
       "browserSupportCount": 2,
       "wptScore": null,
       "wptByBrowser": {},
-      "developerUpvotes": 7,
+      "developerUpvotes": 8,
       "vendorPositions": []
     },
     {
@@ -46550,14 +46550,14 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.6792,
+      "wptScore": 0.6887,
       "wptByBrowser": {
         "chrome": 0.9623,
         "edge": 0.9623,
         "firefox": 0.0377,
-        "safari": 0.7547
+        "safari": 0.7925
       },
-      "developerUpvotes": 75,
+      "developerUpvotes": 76,
       "vendorPositions": [
         {
           "vendor": "mozilla",
@@ -46702,12 +46702,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7415,
+      "wptScore": 0.7472,
       "wptByBrowser": {
         "chrome": 0.7727,
         "edge": 0.7386,
         "firefox": 0.7159,
-        "safari": 0.7386
+        "safari": 0.7614
       },
       "developerUpvotes": 1,
       "vendorPositions": []
@@ -47230,12 +47230,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.7708,
+      "wptScore": 0.75,
       "wptByBrowser": {
         "chrome": 0.9167,
         "edge": 1,
         "firefox": 0.6667,
-        "safari": 0.5
+        "safari": 0.4167
       },
       "developerUpvotes": 33,
       "vendorPositions": []
@@ -47845,12 +47845,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.6905,
+      "wptScore": 0.7024,
       "wptByBrowser": {
         "chrome": 0.8571,
         "edge": 0.8571,
         "firefox": 0.0952,
-        "safari": 0.9524
+        "safari": 1
       },
       "developerUpvotes": 4,
       "vendorPositions": []
@@ -48112,12 +48112,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.1731,
+      "wptScore": 0.25,
       "wptByBrowser": {
         "chrome": 0.1538,
         "edge": 0.1538,
         "firefox": 0.1538,
-        "safari": 0.2308
+        "safari": 0.5385
       },
       "developerUpvotes": 40,
       "vendorPositions": []
@@ -48635,12 +48635,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.5714,
+      "wptScore": 0.5655,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.1429,
-        "safari": 0.1429
+        "safari": 0.119
       },
       "developerUpvotes": 2,
       "vendorPositions": []
@@ -49127,7 +49127,7 @@
       "browserSupportCount": 2,
       "wptScore": null,
       "wptByBrowser": {},
-      "developerUpvotes": 32,
+      "developerUpvotes": 34,
       "vendorPositions": []
     },
     {
@@ -49223,12 +49223,12 @@
         }
       },
       "browserSupportCount": 4,
-      "wptScore": 0.7313,
+      "wptScore": 0.7531,
       "wptByBrowser": {
         "chrome": 0.8875,
         "edge": 0.8625,
         "firefox": 0.675,
-        "safari": 0.5
+        "safari": 0.5875
       },
       "developerUpvotes": 17,
       "vendorPositions": []
@@ -49662,12 +49662,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.81,
+      "wptScore": 0.8133,
       "wptByBrowser": {
         "chrome": 1,
         "edge": 1,
         "firefox": 0.3067,
-        "safari": 0.9333
+        "safari": 0.9467
       },
       "developerUpvotes": 36,
       "vendorPositions": [
@@ -49770,12 +49770,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.75,
+      "wptScore": 0.9063,
       "wptByBrowser": {
         "chrome": 0.875,
         "edge": 0.875,
         "firefox": 1,
-        "safari": 0.25
+        "safari": 0.875
       },
       "developerUpvotes": 29,
       "vendorPositions": [
@@ -50397,12 +50397,12 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.625,
+      "wptScore": 0.7,
       "wptByBrowser": {
         "chrome": 0.7,
         "edge": 0.7,
         "firefox": 0.7,
-        "safari": 0.4
+        "safari": 0.7
       },
       "developerUpvotes": 24,
       "vendorPositions": []
@@ -50851,12 +50851,12 @@
         }
       },
       "browserSupportCount": 1,
-      "wptScore": 0.625,
+      "wptScore": 0.7197,
       "wptByBrowser": {
         "chrome": 0.7461,
-        "edge": 0.7539,
+        "edge": 0.7578,
         "firefox": 0.8906,
-        "safari": 0.1094
+        "safari": 0.4844
       },
       "developerUpvotes": 2,
       "vendorPositions": []
@@ -50903,10 +50903,10 @@
         }
       },
       "browserSupportCount": 3,
-      "wptScore": 0.5804,
+      "wptScore": 0.5798,
       "wptByBrowser": {
         "chrome": 0.7746,
-        "edge": 0.7969,
+        "edge": 0.7946,
         "firefox": 0.75,
         "safari": 0
       },
@@ -51419,12 +51419,12 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.0833,
+      "wptScore": 0.2812,
       "wptByBrowser": {
         "chrome": 0.0833,
         "edge": 0.0833,
         "firefox": 0.0833,
-        "safari": 0.0833
+        "safari": 0.875
       },
       "developerUpvotes": 2,
       "vendorPositions": []
@@ -51669,12 +51669,12 @@
         }
       },
       "browserSupportCount": 0,
-      "wptScore": 0.3462,
+      "wptScore": 0.5096,
       "wptByBrowser": {
         "chrome": 0.3462,
         "edge": 0.3462,
         "firefox": 0.3462,
-        "safari": 0.3462
+        "safari": 1
       },
       "developerUpvotes": 1,
       "vendorPositions": []
